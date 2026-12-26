@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# PHP / Laravel
+/vendor/
+/source/vendor/
+/source/storage/*.key
+/source/storage/logs/*
+/source/bootstrap/cache/*
+!/source/bootstrap/cache/.gitignore
+/source/public/storage
+/source/node_modules/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

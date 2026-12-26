@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Creator Studio - FlipPlay</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Flip<span>Play</span></a><nav><a href="index.html">Beranda</a><a id="creator-menu" href="creator.html">Creator Studio</a><button id="logout-button" class="link-button" type="button">Logout</button></nav></header>
+<main class="container creator-layout">
+<section class="section-heading"><div><p class="eyebrow">CREATOR AREA</p><h1>Creator Studio</h1><p class="muted">Kelola katalog konten FlipPlay.</p></div></section>
+<section class="panel">
+<h2 id="form-title">Tambah Konten</h2>
+<form id="media-form" enctype="multipart/form-data">
+<div class="form-grid">
+<label>Judul<input name="title" required maxlength="150"><small data-error="title"></small></label>
+<label>Jenis<select name="type" required><option value="">Pilih jenis</option><option value="film">Film</option><option value="series">Series</option><option value="game">Game</option><option value="music">Musik</option></select><small data-error="type"></small></label>
+<label>Genre<input name="genre" required maxlength="100"><small data-error="genre"></small></label>
+<label>Tahun Rilis<input name="release_year" type="number" min="1888" max="2100"></label>
+<label class="wide">Deskripsi<textarea name="description" rows="3" maxlength="5000"></textarea></label>
+<label class="wide">Cover / Thumbnail<input name="thumbnail" type="file" accept="image/jpeg,image/png,image/webp"><small>JPG, JPEG, PNG, WEBP; maksimal 10 MB. Saat edit, file boleh dikosongkan untuk mempertahankan cover lama.</small><small data-error="thumbnail"></small></label>
+</div>
+<p id="form-error" class="form-error" role="alert"></p>
+<div class="actions"><button id="submit-button" class="button" type="submit">Simpan Konten</button><button id="cancel-edit" class="button button-outline hidden" type="button">Batal Edit</button></div>
+</form>
+</section>
+<section class="section">
+<div class="section-heading"><h2>Konten Saya</h2><button id="refresh-creator" class="button button-outline" type="button">Muat Ulang</button></div>
+<p id="creator-status" class="status" role="status">Memuat konten...</p><div id="creator-list" class="creator-list"></div>
+</section>
+</main>
+<script src="config.js"></script><script src="js/api.js"></script><script src="js/common.js"></script><script src="js/creator.js"></script>
+</body></html>

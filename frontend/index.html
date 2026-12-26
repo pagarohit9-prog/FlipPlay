@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlipPlay - Temukan Hiburanmu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="index.html">Flip<span>Play</span></a>
+        <nav id="navigation">
+            <a href="index.html">Beranda</a>
+            <a id="creator-menu" class="hidden" href="creator.html">Creator Studio</a>
+            <a id="login-menu" href="login.html">Login</a>
+            <a id="register-menu" href="register.html">Daftar</a>
+            <button id="logout-button" class="link-button hidden" type="button">Logout</button>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="hero">
+            <p class="eyebrow">YOUR ENTERTAINMENT SPACE</p>
+            <h1>Temukan tontonan dan hiburan favoritmu.</h1>
+            <p>Jelajahi koleksi film, series, game, dan musik di FlipPlay.</p>
+            <div class="hero-actions">
+                <a class="button" href="#catalog">Jelajahi Konten</a>
+                <a class="button button-outline" href="register.html">Buat Akun</a>
+            </div>
+        </section>
+        <section id="catalog" class="section">
+            <div class="section-heading">
+                <div><p class="eyebrow">FLIPPLAY CATALOG</p><h2>Katalog Konten</h2></div>
+                <button id="refresh-button" class="button button-outline" type="button">Muat Ulang</button>
+            </div>
+            <p id="status-message" class="status" role="status">Memuat konten...</p>
+            <div id="media-list" class="media-grid"></div>
+            <div id="pagination" class="pagination"></div>
+        </section>
+    </main>
+    <footer>© 2026 FlipPlay. Discover something worth your time.</footer>
+    <script src="config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

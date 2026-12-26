@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Daftar - FlipPlay</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">Flip<span>Play</span></a><nav><a href="index.html">Beranda</a><a href="login.html">Login</a></nav></header>
+<main class="auth-wrap"><section class="panel auth-panel"><p class="eyebrow">JOIN FLIPPLAY</p><h1>Buat akun baru</h1><p class="muted">Akun yang didaftarkan melalui halaman ini memiliki role user.</p>
+<form id="register-form">
+<label>Nama<input type="text" name="name" required maxlength="255" autocomplete="name"><small data-error="name"></small></label>
+<label>Email<input type="email" name="email" required autocomplete="email"><small data-error="email"></small></label>
+<label>Password<input type="password" name="password" required minlength="8" autocomplete="new-password"><small data-error="password"></small></label>
+<label>Konfirmasi Password<input type="password" name="password_confirmation" required minlength="8" autocomplete="new-password"></label>
+<p id="form-error" class="form-error" role="alert"></p>
+<button class="button full" type="submit">Daftar</button>
+</form><p class="muted center">Sudah punya akun? <a href="login.html">Login</a></p></section></main>
+<script src="config.js"></script><script src="js/api.js"></script><script src="js/auth.js"></script>
+</body></html>
